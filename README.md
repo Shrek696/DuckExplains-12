@@ -101,6 +101,7 @@ In any modern browser. Nothing to download.
   SQL and misleading charts
 - [Part 11](https://shrek696.github.io/DuckExplains-11/): variables, functions,
   loops, if statements and arrays
+- [Part 13](https://shrek696.github.io/DuckExplains-13/): how code works
 
 ---
 
